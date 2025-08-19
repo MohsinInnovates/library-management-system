@@ -1,5 +1,22 @@
 # Library Management System
 
+## Project Overview
+This project is a Library Management System built using MySQL. The primary goal was to design and implement a relational database to efficiently manage library resources, including books, members, and transactions.
+
+## Key Features
+- **Database Schema:** Designed a structured database with multiple tables (e.g., Books, Members, Borrowed_Books).
+- **Data Integrity:** Ensured data consistency and integrity using primary and foreign keys.
+- **Querying:** Wrote SQL queries to perform key operations like adding new books, tracking borrowed books, and generating reports.
+
+## Tools & Technologies
+This project was completed using the following tools:
+- **MySQL:** For database management and querying.
+- **SQL:** The language used to create and manipulate the database.
+- **GitHub:** For version control.
+
+## How to Use
+You can view the database schema and all the SQL scripts by exploring the files in this repository. The scripts can be run in any MySQL client to recreate the database.
+
 This repository contains the database design and SQL script for a simple library management system. The goal of this project is to organize books, members, and their borrowing records for a small-scale library.
 
 Database Schema (ER Diagram)
@@ -32,3 +49,4 @@ The database consists of the following three tables:
 
 SQL Script
 This repository includes a complete SQL script file named **`library_management_system.sql`**. You can run this script in MySQL Workbench to create the entire database, including all tables and sample data, in a single step.
+
